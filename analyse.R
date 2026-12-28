@@ -41,4 +41,12 @@ g <- rbind(data.frame(classe = v$classe, n = v$projete, s = "Projection de Lesli
 figure(ggplot(g, aes(classe, n / 1000, fill = s)) + geom_col(position = "dodge", width = .75) + scale_fill_manual(values = c(ORANGE, BLEU), name = NULL) +
   theme(axis.text.x = element_text(angle = 45, hjust = 1), legend.position = "bottom") +
   labs(title = "Portugal, femmes en 2025 : projection sans migration et population observée", x = NULL, y = "Milliers"), "projection_2025.png", 9)
+i20 <- ind(d$pop_2020)
+write.csv(data.frame(indicateur = names(i25), valeur_2020 = i20, projection_2025 = i25), "resultats/indicateurs.csv", row.names = FALSE)
+write.csv(data.frame(classe = d$classe, pop_2020 = d$pop_2020, projection_2025 = proj, variation = proj - d$pop_2020, part_2020 = 100 * d$pop_2020 / sum(d$pop_2020), part_2025 = 100 * proj / sum(proj)), "resultats/projection.csv", row.names = FALSE)
+k <- d$tsf_annuel > 0
+write.csv(data.frame(classe = d$classe, fecondite = 5 * d$tsf_annuel, survie = d$survie, contribution = 5 * d$tsf_annuel * d$survie * .4886)[k, ], "resultats/nrr.csv", row.names = FALSE)
+w <- data.frame(classe = factor(d$classe, d$classe), v = proj - d$pop_2020)
+figure(ggplot(w, aes(classe, v / 1000, fill = v > 0)) + geom_col(show.legend = FALSE) + scale_fill_manual(values = c(ORANGE, BLEU)) + theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+  labs(title = "Variation des effectifs féminins par âge, 2020-2025 (projection)", x = NULL, y = "Milliers"), "variation.png", 9)
 finir()

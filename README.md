@@ -4,6 +4,8 @@ Population féminine par classe quinquennale, 2020 vers 2025, sans migration (Hu
 
 **Résultat.** 5,40 millions de femmes en 2025, dont 27,6 % de 65 ans ou plus. Taux net de reproduction : 0,69.
 
+**[Voir tous les résultats : tableaux, tests et interprétation](RESULTATS.md)**
+
 ![Projection et observé](resultats/projection_2025.png)
 
 **Confrontation à 2025.** Eurostat compte 5,82 millions de femmes au 1er janvier 2025, soit 420 000 de plus. L'écart vient surtout des âges actifs, ce qui correspond à la migration absente du modèle.
