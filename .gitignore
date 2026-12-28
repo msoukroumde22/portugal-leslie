@@ -1,0 +1,6 @@
+*.DTA
+.Rhistory
+.RData
+Rplots.pdf
+**/data/micro/
+**/resultats/micro_*
