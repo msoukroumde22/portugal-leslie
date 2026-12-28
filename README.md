@@ -19,6 +19,7 @@ Population féminine par classe quinquennale, 2020 vers 2025, sans migration (Hu
 ```
 Rscript installer.R
 Rscript analyse.R
+Rscript graphiques.R
 ```
 
 `resultats/controles.csv` compare chaque valeur recalculée à celle du rapport.

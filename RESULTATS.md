@@ -44,6 +44,10 @@ Au total, la population féminine recule de 47 000 personnes (-0,9 %). Ce petit 
 
 En cinq ans, la part des 65 ans ou plus gagne 2,7 points et le taux de dépendance 5,4 points. Il y aurait 2,3 femmes âgées pour une fille de moins de 15 ans.
 
+![Répartition par âge](resultats/repartition.png)
+
+Part de chaque classe d'âge dans la population féminine, en %. La courbe glisse vers la droite : la population vieillit.
+
 ## 3. Renouvellement des générations
 
 | Âge | Fécondité sur 5 ans | Survie | Contribution |
